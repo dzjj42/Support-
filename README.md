@@ -90,7 +90,7 @@
         <h3>01 — Initial Greeting</h3>
 
         <div class="message" id="message1">
-            Hello I'm Trial Administrator its_danielv2 -
+            Hello I'm Junior Administrator its_danielv2 -
             How can I help you today? (If i'm late say void)
         </div>
 
